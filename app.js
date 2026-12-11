@@ -10,11 +10,12 @@ const user = {
 
 sayName: function() {
   console.log(this.name);
-}
-};
-user.sayName();
+},
 
-function sayMySpecies() {
+sayMySpecies: function() {
   console.log(this.species);
 }
+};
+
+user.sayName();
 user.sayMySpecies();
